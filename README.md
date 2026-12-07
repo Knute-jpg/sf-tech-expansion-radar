@@ -1,1 +1,1 @@
-# sf-tech-expansion-radar
+.github/workflows/daily-digest.yml
